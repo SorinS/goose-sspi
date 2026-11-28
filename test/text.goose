@@ -4,7 +4,7 @@
 
 import std;
 import sspi from "..";
-import net from "SorinS/netgoose@v0.9.4";
+import net from "SorinS/netgoose@v0.9.5";
 import sspi.negotiate;
 
 fn main() {

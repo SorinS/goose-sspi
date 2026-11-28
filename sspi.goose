@@ -36,7 +36,7 @@ namespace sspi;
 import std;
 
 import native;
-import net from "SorinS/netgoose@v0.9.4";
+import net from "SorinS/netgoose@v0.9.5";
 
 // --- Packages and constants -----------------------------------------------------
 
