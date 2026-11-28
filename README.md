@@ -12,8 +12,8 @@ time, and the messages a context protects. Two modules use it:
 | `sspi.negotiate` | HTTP's Negotiate authentication (RFC 4559) from the Windows login: Kerberos in a domain, NTLM otherwise |
 
 ```goose
-import sspi from "SorinS/sspigoose@v0.9.1";
-import net from "SorinS/netgoose@v0.9.1";   // sspi needs it; the root declares it
+import sspi from "SorinS/sspigoose@v0.9.4";
+import net from "SorinS/netgoose@v0.9.4";   // sspi needs it; the root declares it
 import sspi.schannel;
 
 fn main() {
