@@ -12,12 +12,11 @@
 import std;
 import os;
 import sspi from "..";
-import entropy from "SorinS/entropygoose@v0.9.5";
-import net from "SorinS/netgoose@v0.9.5";
-import bignum from "SorinS/bigmongoose@v0.9.5";
-import asn1 from "SorinS/asn1goose@v0.9.5";
-import x509 from "SorinS/x509goose@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
+import net from "SorinS/netgoose@v0.9.6";
 import sspi.schannel;
+import crypto.asn1;
+import crypto.x509;
 
 fn usage() {
     write_stderr("usage: https_get [--insecure] [--tls1.2 | --tls1.3] [--body] https://host[:port]/path\n");

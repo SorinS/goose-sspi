@@ -12,8 +12,8 @@ time, and the messages a context protects. Two modules use it:
 | `sspi.negotiate` | HTTP's Negotiate authentication (RFC 4559) from the Windows login: Kerberos in a domain, NTLM otherwise |
 
 ```goose
-import sspi from "SorinS/sspigoose@v0.9.5";
-import net from "SorinS/netgoose@v0.9.5";   // sspi needs it; the root declares it
+import sspi from "SorinS/sspigoose@v0.9.6";
+import net from "SorinS/netgoose@v0.9.6";   // sspi needs it; the root declares it
 import sspi.schannel;
 
 fn main() {
@@ -157,7 +157,7 @@ With a goose that cannot start it off Windows, `run_tests.py`
 type-checks it there instead.
 
 The live check builds the examples, gslib's TLS server
-(`crypto/tls/tools/peer`, relayed to a local socket) and `goose-ntlm`. It
+(goose-crypto's `tls/tools/peer`, relayed to a local socket) and `goose-ntlm`. It
 connects through Schannel to gslib's TLS server at TLS 1.3 and 1.2 with
 P-256 and RSA certificates, through a TLS 1.3 KeyUpdate and with 128 KiB
 bodies, and sees its test root refused without `--insecure`. With

@@ -7,7 +7,7 @@
 
 import std;
 import sspi from "..";
-import net from "SorinS/netgoose@v0.9.5";
+import net from "SorinS/netgoose@v0.9.6";
 
 fn find(list: const sspi::Package[:], name: const u8[:]) -> bool {
     for p in list { if p.name == name { return true; } }
